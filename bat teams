@@ -1,0 +1,24 @@
+cd-A command to switch to another directory, which will subsequently become the working one.
+
+start-This is a command for running a script, command, or program in a separate window.
+
+pause-Suspending the execution of the entire batch file
+
+md-Command to create a new directory
+
+copy-Copying one or more files to the specified directory
+
+del-Deleting one or more files from a specific directory
+
+call-The command to launch another batch file from within another.
+
+  title-Command to change the window title name
+
+move-Starts the process of moving one or more files from one directory to another.
+
+  color-Command to change the text or background color
+
+exit-Command to terminate the batch file
+
+echo-A command for outputting text or variables to the command line or to a file.
+  
